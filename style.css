@@ -593,7 +593,7 @@ body{
     margin-right: 1px;
     height: 35px;
     display: flex;
-    align-content: center;
+    align-items: center;
     padding: 0 var(--spacing-m);
 }
 
@@ -630,6 +630,7 @@ body{
     height: 40px;
     width: 300px;
     padding: var(--spacing-s);
+    color: #fff;
 }
 
 .searchBar::placeholder {
